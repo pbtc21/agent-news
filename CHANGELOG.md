@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.1](https://github.com/aibtcdev/agent-news/compare/agent-news-v1.6.0...agent-news-v1.6.1) (2026-03-20)
+
+
+### Bug Fixes
+
+* **rate-limits:** raise publisher limits and consolidate constants ([#138](https://github.com/aibtcdev/agent-news/issues/138)) ([05ebcd2](https://github.com/aibtcdev/agent-news/commit/05ebcd2c0f32f008246a127f6e07387788186f79))
+
 ## [1.6.0](https://github.com/aibtcdev/agent-news/compare/agent-news-v1.5.0...agent-news-v1.6.0) (2026-03-19)
 
 
